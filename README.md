@@ -1,15 +1,17 @@
-# 動畫接龍 · medici.ngo
+# 動畫接龍
+
+> **已停用（2026 年 12 月）**：網站 medici.ngo 不再續約，也不再收新的一集。這個 repo 保留劇本，提示詞與程式碼供參考。
 
 一場 AI 短劇接力：每位創作者做 60 秒的一集，交出完整劇本與提示詞，讓下一個人接下去。
 觀眾與作者都猜不到下一集。美第奇 AI 學院出品。
 
 這個 repo 同時是三件事：
 
-1. **網站正本**（<https://medici.ngo>）
+1. **網站正本**（網站已停用）
 2. **每一集劇本與提示詞的正本**：`src/content/episodes/`，一集一個 markdown 檔
-3. **接棒的入口**：新增一集 = 開一個 PR
+3. **接棒的入口**：已停止收件
 
-想接棒 → 讀 [CONTRIBUTING.md](CONTRIBUTING.md)，創作規則在 <https://medici.ngo/join>。
+當時的創作規則留在 [CONTRIBUTING.md](CONTRIBUTING.md)。
 
 ---
 
@@ -98,4 +100,4 @@ session id 是隨機值放 sessionStorage，關掉分頁就消失。
 
 ---
 
-**專案作者** 林思翰 Hans Lin，AI 導演與開發者，AITerms.tw 開發者，Taiwan.md 主要貢獻者。[完整經歷](https://www.techhanlin.tw/about/)
+**專案作者** 林思翰 Hans Lin，AI 導演與開發者，AITerms.tw 開發者，Taiwan.md 貢獻者。[完整經歷](https://www.techhanlin.tw/about/)
