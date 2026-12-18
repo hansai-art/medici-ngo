@@ -95,3 +95,7 @@ npm run verify
 不存 IP、不存 User-Agent、不做裝置指紋、不落 cookie。
 session id 是隨機值放 sessionStorage，關掉分頁就消失。
 追蹤只用來改劇本，不用來追人。
+
+---
+
+**專案作者** 林思翰 Hans Lin，AI 導演與開發者，AITerms.tw 開發者，Taiwan.md 主要貢獻者。[完整經歷](https://www.techhanlin.tw/about/)
